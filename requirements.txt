@@ -1,0 +1,16 @@
+# Heavy ML deps (carried over from legacy/backend — already installed in .venv).
+torch>=2.1
+torchvision>=0.16
+timm>=0.9.16
+grad-cam>=1.5.4
+
+numpy>=1.26
+opencv-python-headless>=4.9
+Pillow>=10.2
+matplotlib>=3.8
+
+# UI
+gradio>=4.44
+
+# Dev
+pytest>=8.0

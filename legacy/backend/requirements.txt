@@ -1,0 +1,17 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.5
+python-multipart>=0.0.9
+
+torch>=2.1
+torchvision>=0.16
+timm>=0.9.16
+grad-cam>=1.5.4
+
+onnxruntime>=1.17
+numpy>=1.26
+opencv-python-headless>=4.9
+Pillow>=10.2
+
+pytest>=8.0
+httpx>=0.27
